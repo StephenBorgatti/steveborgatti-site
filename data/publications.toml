@@ -48,6 +48,7 @@ citation = "Borgatti, SP, Halgin, DS, Bertoni, VB. (submitted). The EESOP Fables
 type = "article"
 year = "2027"
 citation = "Everett, M. G., & Borgatti, S. P. (2027). Eigenvector centrality in disconnected networks. Social Networks, 88, 167-182."
+pdf = "2027-everett-eigenvector-centrality-in-disconnected-networks.pdf"
 doi = "10.1016/j.socnet.2026.11.002"
 
 [[pub]]
