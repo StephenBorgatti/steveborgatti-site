@@ -32,7 +32,7 @@ toc-title: Sections
 ::: {.pub-list}
 
 - **Borgatti, SP**, Halgin, DS, Bertoni, VB. (submitted). The EESOP Fables: Endogeneity, Self-Organization, and the Reification of Networks. Social Networks.
-- Everett, MG & **Borgatti, SP** (forthcoming). Eigenvector Centrality in Disconnected Networks. Social Networks.
+- Everett, M. G., & **Borgatti, S. P.** (2027). Eigenvector centrality in disconnected networks. Social Networks, 88, 167-182. [DOI](https://doi.org/10.1016/j.socnet.2026.11.002){.pub-link}
 - **Borgatti, SP**, & Everett, MG. (2026) Beyond Constraint: Measuring Brokerage Opportunity and Exclusivity. Strategy Science. Advance online publication. https://doi.org/10.1287/stsc.2026.0799 [DOI](https://doi.org/10.1287/stsc.2026.0799){.pub-link}
 - Everett, M. G., & **Borgatti, S. P.** (2026). Alter composition with overlapping group memberships. Social Networks, 85, 80-88.
 - Ling, J., Brands, R., Brass, D. J., Liu, D., **Borgatti, S. P.**, & Mehra, A. (2026). Gender, structural holes, and citations: The effects of women’s increasing proportional representation in a field. Group & Organization Management, 51(4), 2042-2077.
